@@ -2,7 +2,7 @@
   <img src="dashboard/assets/maze-bot.svg" alt="MazeBot line-art icon" width="96">
   <h1>MazeBot Engineering Dashboard</h1>
   <p>Maze-solving robot · Microprocessor Lab Finals · A.Y. 2025–2026</p>
-  <p><strong>Last updated:</strong> 2026-12-17 UTC</p>
+  <p><strong>Last updated:</strong> 2026-12-18 UTC</p>
 </div>
 
 > A living project snapshot generated from `dashboard/config.json` and repository history. Progress percentages are engineering estimates based on checked-in evidence, not automated hardware test results.
@@ -84,20 +84,20 @@ Motor commands are open-loop: the sketch uses fixed PWM values and timed turns. 
 | Stars | 0 |
 | Forks | 0 |
 | Open issues | 0 |
-| GitHub repository size | 6,498 KB |
+| GitHub repository size | 6,502 KB |
 | Tracked files | 9 |
-| Git commits | 67 |
+| Git commits | 68 |
 | Contributors in local history | 4 |
 
 ## Recent commits
 
 | Date | Commit |
 |---|---|
+| 2026-12-17 | [`6cb015d` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/6cb015d3d800f91a2bd05a0d3ddeeceadfb31539) |
 | 2026-12-16 | [`943b131` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/943b131d511a508c36ff5bcbd606317ff6ea8349) |
 | 2026-12-15 | [`a1417b2` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/a1417b2d8677f07a0816d2f257e20b8404c4e3c8) |
 | 2026-12-14 | [`07ff8bb` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/07ff8bbdb3655642d07e1444382ece0f11f95a30) |
 | 2026-12-13 | [`fc03647` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/fc0364754d587d3d3d291ab1e6497704733a30bc) |
-| 2026-12-12 | [`77dc026` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/77dc0262406e85ffe121ee018e577d9a5c731a72) |
 
 ## Maze and run footage
 
