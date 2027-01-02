@@ -2,7 +2,7 @@
   <img src="dashboard/assets/maze-bot.svg" alt="MazeBot line-art icon" width="96">
   <h1>MazeBot Engineering Dashboard</h1>
   <p>Maze-solving robot · Microprocessor Lab Finals · A.Y. 2025–2026</p>
-  <p><strong>Last updated:</strong> 2027-01-01 UTC</p>
+  <p><strong>Last updated:</strong> 2027-01-02 UTC</p>
 </div>
 
 > A living project snapshot generated from `dashboard/config.json` and repository history. Progress percentages are engineering estimates based on checked-in evidence, not automated hardware test results.
@@ -86,18 +86,18 @@ Motor commands are open-loop: the sketch uses fixed PWM values and timed turns. 
 | Open issues | 0 |
 | GitHub repository size | 6,530 KB |
 | Tracked files | 9 |
-| Git commits | 82 |
+| Git commits | 83 |
 | Contributors in local history | 4 |
 
 ## Recent commits
 
 | Date | Commit |
 |---|---|
+| 2027-01-01 | [`a8852b2` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/a8852b20645afd7900a60a10185f2ca123811188) |
 | 2026-12-31 | [`5965e4b` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/5965e4bb3143a18d610f5a2a3be27c1ee47aadf5) |
 | 2026-12-30 | [`fdf4ef9` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/fdf4ef9abd6de52520cb563a9832929f04678521) |
 | 2026-12-29 | [`4fc2022` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/4fc2022e1e9749631831e57994c3a8f9c8173e9a) |
 | 2026-12-28 | [`a616224` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/a61622468e9580211cdd053728302a55c7f6a7b7) |
-| 2026-12-27 | [`b69b864` chore: refresh robotics dashboard [skip ci]](https://github.com/Comp-Alex/MazeBot-Finals-in-Microprocessor-Lab/commit/b69b8648cae9923ba93d5444f23d389a4ec5008a) |
 
 ## Maze and run footage
 
